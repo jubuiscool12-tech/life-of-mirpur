@@ -1,0 +1,6 @@
+{
+  "name": "Dhaka 3D Open World",
+  "description": "Lightweight Three.js 3D playable map of Mirpur & Sangshad Bhaban powered by live Overpass API OpenStreetMap data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
